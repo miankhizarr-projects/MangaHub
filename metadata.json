@@ -1,0 +1,5 @@
+{
+  "name": "MangaHub (Github-connected)",
+  "description": "A modern, web-based manga reading application that allows users to search for manga, view information and chapters, and read manga in a flexible reader with both paginated and long-strip modes.",
+  "requestFramePermissions": []
+}
